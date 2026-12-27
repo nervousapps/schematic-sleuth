@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="Schematic Sleuth — a neon magnifying glass examining a glowing circuit schematic for a fault">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151129"/>
+      <stop offset="1" stop-color="#221a44"/>
+    </linearGradient>
+    <radialGradient id="mintAmb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2fe39d" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#2fe39d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkAmb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff4fb8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#ff4fb8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lavAmb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7a4dff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#7a4dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lensTint" cx="0.42" cy="0.34" r="0.85">
+      <stop offset="0" stop-color="#9be8ff" stop-opacity="0.13"/>
+      <stop offset="0.55" stop-color="#9be8ff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#c4a7ff" stop-opacity="0.16"/>
+    </radialGradient>
+    <radialGradient id="faultGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff4fb8" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#ff4fb8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff4fb8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6d6ff"/>
+      <stop offset="0.5" stop-color="#ff9ede"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc2e7"/>
+      <stop offset="1" stop-color="#ff7ad1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- night-sky background + ambient glows -->
+  <rect width="1200" height="450" fill="url(#bg)"/>
+  <circle cx="170" cy="400" r="280" fill="url(#mintAmb)"/>
+  <circle cx="1040" cy="60" r="300" fill="url(#pinkAmb)"/>
+  <circle cx="600" cy="200" r="340" fill="url(#lavAmb)"/>
+  <g fill="#d9cfff">
+    <circle cx="80" cy="70" r="2" opacity="0.25"/><circle cx="200" cy="42" r="1.5" opacity="0.2"/>
+    <circle cx="350" cy="62" r="2" opacity="0.18"/><circle cx="520" cy="40" r="1.5" opacity="0.22"/>
+    <circle cx="700" cy="45" r="2" opacity="0.2"/><circle cx="900" cy="55" r="1.5" opacity="0.25"/>
+    <circle cx="1090" cy="240" r="2" opacity="0.18"/><circle cx="60" cy="300" r="2" opacity="0.22"/>
+    <circle cx="180" cy="385" r="1.5" opacity="0.18"/><circle cx="450" cy="405" r="2" opacity="0.2"/>
+    <circle cx="960" cy="405" r="1.5" opacity="0.2"/><circle cx="1150" cy="380" r="2" opacity="0.15"/>
+  </g>
+
+  <!-- faint background texture -->
+  <g stroke="#64f3c2" stroke-opacity="0.08" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 58 H130 V150"/>
+    <path d="M1200 392 H1070 V300"/>
+    <path d="M0 402 H96"/>
+    <path d="M1200 44 H1116"/>
+  </g>
+
+  <!-- ===== circuit network — neon mint tubes (halo / glow / core) ===== -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 200 H1160 M250 200 V126 H215 M950 200 V120 H1043 M360 200 V292 H258 M850 200 V300 H884 M946 300 H1010" stroke="#2fe39d" stroke-width="22" opacity="0.10"/>
+    <path d="M40 200 H1160 M250 200 V126 H215 M950 200 V120 H1043 M360 200 V292 H258 M850 200 V300 H884 M946 300 H1010" stroke="#2fe39d" stroke-width="11" opacity="0.30"/>
+    <path d="M40 200 H1160 M250 200 V126 H215 M950 200 V120 H1043 M360 200 V292 H258 M850 200 V300 H884 M946 300 H1010" stroke="#b9ffe2" stroke-width="5" opacity="0.95"/>
+    <!-- cyan accent extensions -->
+    <path d="M40 126 H78 M1075 120 H1160 M150 292 H258 M1010 300 H1120" stroke="#35cfee" stroke-width="18" opacity="0.10"/>
+    <path d="M40 126 H78 M1075 120 H1160 M150 292 H258 M1010 300 H1120" stroke="#35cfee" stroke-width="9" opacity="0.28"/>
+    <path d="M40 126 H78 M1075 120 H1160 M150 292 H258 M1010 300 H1120" stroke="#c9f6ff" stroke-width="4" opacity="0.95"/>
+  </g>
+
+  <!-- vias at bus junctions -->
+  <g fill="none">
+    <g stroke="#2fe39d" stroke-width="12" opacity="0.22">
+      <circle cx="250" cy="200" r="11"/><circle cx="950" cy="200" r="11"/>
+      <circle cx="360" cy="200" r="11"/><circle cx="850" cy="200" r="11"/>
+    </g>
+    <g fill="#151129" stroke="#b9ffe2" stroke-width="5">
+      <circle cx="250" cy="200" r="11"/><circle cx="950" cy="200" r="11"/>
+      <circle cx="360" cy="200" r="11"/><circle cx="850" cy="200" r="11"/>
+    </g>
+    <g fill="#2fe39d" opacity="0.20">
+      <circle cx="258" cy="292" r="12"/><circle cx="1043" cy="120" r="12"/>
+    </g>
+    <g fill="#b9ffe2">
+      <circle cx="258" cy="292" r="7"/><circle cx="1043" cy="120" r="7"/>
+    </g>
+  </g>
+
+  <!-- chip (upper-left) — neon-outlined -->
+  <g>
+    <rect x="95" y="90" width="120" height="72" rx="10" fill="none" stroke="#2fe39d" stroke-width="14" opacity="0.15"/>
+    <rect x="95" y="90" width="120" height="72" rx="10" fill="#1d1737" stroke="#64f3c2" stroke-width="4"/>
+    <g fill="#64f3c2">
+      <rect x="79" y="102" width="16" height="9" rx="3"/><rect x="79" y="121" width="16" height="9" rx="3"/><rect x="79" y="140" width="16" height="9" rx="3"/>
+      <rect x="215" y="102" width="16" height="9" rx="3"/><rect x="215" y="121" width="16" height="9" rx="3"/><rect x="215" y="140" width="16" height="9" rx="3"/>
+    </g>
+    <circle cx="117" cy="112" r="6" fill="#ffd9f0" opacity="0.9"/>
+  </g>
+
+  <!-- resistor (lower-right) — neon cyan body -->
+  <rect x="884" y="286" width="62" height="28" rx="5" fill="none" stroke="#35cfee" stroke-width="14" opacity="0.18"/>
+  <rect x="884" y="286" width="62" height="28" rx="5" fill="#1d1737" stroke="#7de8ff" stroke-width="5"/>
+
+  <!-- capacitor (upper-right) — neon plates -->
+  <g stroke-linecap="round">
+    <g stroke="#35cfee" stroke-width="16" opacity="0.18">
+      <line x1="1043" y1="98" x2="1043" y2="142"/><line x1="1061" y1="98" x2="1061" y2="142"/>
+    </g>
+    <g stroke="#c9f6ff" stroke-width="7">
+      <line x1="1043" y1="98" x2="1043" y2="142"/><line x1="1061" y1="98" x2="1061" y2="142"/>
+    </g>
+  </g>
+
+  <!-- ===== the found fault — hot-pink neon (under the lens) ===== -->
+  <circle cx="600" cy="200" r="58" fill="url(#faultGlow)"/>
+  <g stroke-linecap="round">
+    <g stroke="#ff4fb8" stroke-width="11" opacity="0.25">
+      <line x1="600" y1="150" x2="600" y2="163"/><line x1="600" y1="237" x2="600" y2="250"/>
+      <line x1="550" y1="200" x2="563" y2="200"/><line x1="637" y1="200" x2="650" y2="200"/>
+    </g>
+    <g stroke="#ff8ad4" stroke-width="5">
+      <line x1="600" y1="150" x2="600" y2="163"/><line x1="600" y1="237" x2="600" y2="250"/>
+      <line x1="550" y1="200" x2="563" y2="200"/><line x1="637" y1="200" x2="650" y2="200"/>
+    </g>
+  </g>
+  <circle cx="600" cy="200" r="21" fill="none" stroke="#ff4fb8" stroke-width="14" opacity="0.30"/>
+  <circle cx="600" cy="200" r="21" fill="none" stroke="#ffc2e7" stroke-width="6"/>
+  <circle cx="600" cy="200" r="9" fill="#ffd9f0"/>
+  <circle cx="600" cy="200" r="3.5" fill="#ffffff" opacity="0.9"/>
+
+  <!-- ===== magnifier — lavender→pink neon tube ===== -->
+  <circle cx="600" cy="200" r="140" fill="url(#lensTint)"/>
+  <g fill="none">
+    <circle cx="600" cy="200" r="152" stroke="#7a4dff" stroke-width="46" opacity="0.10"/>
+    <circle cx="600" cy="200" r="152" stroke="#9d6bff" stroke-width="30" opacity="0.28"/>
+    <circle cx="600" cy="200" r="152" stroke="url(#rim)" stroke-width="16"/>
+    <circle cx="600" cy="200" r="152" stroke="#ffffff" stroke-width="4" opacity="0.70"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M704 304 L838 438" stroke="#ff4fb8" stroke-width="54" opacity="0.10"/>
+    <path d="M704 304 L838 438" stroke="#ff6ec7" stroke-width="40" opacity="0.26"/>
+    <path d="M704 304 L838 438" stroke="url(#handle)" stroke-width="28"/>
+    <path d="M704 304 L838 438" stroke="#ffe3f4" stroke-width="9" opacity="0.85"/>
+  </g>
+  <ellipse cx="536" cy="138" rx="40" ry="20" fill="#ffffff" opacity="0.16" transform="rotate(-38 536 138)"/>
+</svg>

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+# evals are intentionally not published (they reference private board fixtures)
+evals/
